@@ -96,7 +96,6 @@ export interface SiteCopy {
       value: string;
       label: string;
     }[];
-    linkedinCta: string;
     telegramCta: string;
   };
   contact: {
@@ -111,9 +110,6 @@ export interface SiteCopy {
       label: string;
       href: "pos" | "hire";
     }[];
-    linkedinTitle: string;
-    linkedinDesc: string;
-    linkedinCta: string;
     note: string;
   };
   mobileBar: {
@@ -123,7 +119,6 @@ export interface SiteCopy {
   footer: {
     tagline: string;
     rights: string;
-    builtBy: string;
   };
   a11y: {
     toggleTheme: string;
@@ -138,27 +133,27 @@ export const translations: Record<Lang, SiteCopy> = {
     nav: {
       product: "Pocket POS",
       services: "សេវាកម្ម",
-      about: "អំពីខ្ញុំ",
+      about: "អំពីយើង",
       contact: "ទំនាក់ទំនង",
       ctaTelegram: "ទាក់ទង Telegram",
     },
     hero: {
-      eyebrow: "Pocket Ease (ហោប៉ាវ ធូរ) · Muth Veasna",
+      eyebrow: "Pocket Ease (ហោប៉ាវ ធូរ) · ក្រុមវិស្វកម្មផលិតផល",
       titleLine1: "បច្ចេកវិទ្យាដែល",
       titleHighlight: "មិនដែលគាំង — ទោះគ្មានអ៊ីនធឺណិត",
       subtitle:
-        "ខ្ញុំជួយម្ចាស់អាជីវកម្មកម្ពុជាលក់បានរលូន ១០០% ដោយគ្មានអ៊ីនធឺណិតជាមួយ Pocket POS និងជួយស្តាតអាប់កសាងផលិតផល Web & Mobile លឿនជាងមុន ដោយធ្វើការផ្ទាល់ជាមួយ Developer 10+ ឆ្នាំ។",
+        "ក្រុមការងារ Pocket Ease ជួយម្ចាស់អាជីវកម្មកម្ពុជាលក់បានរលូន ១០០% ដោយគ្មានអ៊ីនធឺណិតជាមួយ Pocket POS និងជួយស្តាតអាប់កសាងផលិតផល Web & Mobile លឿនជាងមុន ដោយធ្វើការផ្ទាល់ជាមួយវិស្វករ Full-Stack 10+ ឆ្នាំ។",
       paths: {
         pos: {
           tag: "សម្រាប់ម្ចាស់ហាង · SME & F&B",
-          title: "ខ្ញុំចង់ប្រើ Pocket POS",
+          title: "ត្រូវការ Pocket POS",
           desc: "លក់បាន ១០០% ទោះដាច់អ៊ីនធឺណិត។ ដំណើរការលើ Web PWA និង Flutter App។",
           action: "សាកល្បង Pocket POS",
         },
         hire: {
           tag: "សម្រាប់ Startup · អន្តរជាតិ",
-          title: "ខ្ញុំចង់ជួលអ្នកធ្វើគម្រោង",
-          desc: "MVP, Web/App និងប្រព័ន្ធស្មុគស្មាញ — ធ្វើការផ្ទាល់ គ្មានក្រុមហ៊ុនអន្តរការី។",
+          title: "សហការជាមួយក្រុមយើង",
+          desc: "MVP, Web/App និងប្រព័ន្ធស្មុគស្មាញ — ធ្វើការផ្ទាល់ជាមួយវិស្វករ គ្មានអន្តរការី។",
           action: "មើលសេវាកម្ម & ជជែកផ្ទាល់",
         },
       },
@@ -213,13 +208,13 @@ export const translations: Record<Lang, SiteCopy> = {
     },
     services: {
       eyebrow: "សេវាកម្មសម្រាប់ Startup & អន្តរជាតិ",
-      title: "បានលទ្ធផលដូចក្រុមហ៊ុនធំ — ក្នុងល្បឿន Developer ផ្ទាល់",
+      title: "បានលទ្ធផលកម្រិតខ្ពស់ — ដោយធ្វើការផ្ទាល់ជាមួយក្រុមវិស្វករ",
       subtitle:
-        "ឈប់ខាតពេលជាមួយអ្នកគ្រប់គ្រងគម្រោង និងការប្រជុំគ្មានទីបញ្ចប់។ អ្នកជជែក និងធ្វើការផ្ទាល់ជាមួយអ្នកដែលសរសេរកូដ និងដោះស្រាយបញ្ហាឱ្យអ្នក។",
+        "ឈប់ខាតពេលជាមួយដំណើរការស្មុគស្មាញ និងការប្រជុំគ្មានទីបញ្ចប់។ អ្នកជជែក និងធ្វើការផ្ទាល់ជាមួយក្រុម Pocket Ease ដែលសរសេរកូដ និងដោះស្រាយបញ្ហាឱ្យអ្នក។",
       advantages: [
         {
           title: "គ្មានអន្តរការី",
-          desc: "ជជែកផ្ទាល់ជាមួយ Senior Engineer តាំងពីថ្ងៃទី ១ រហូតដល់ដាក់ឱ្យប្រើប្រាស់។",
+          desc: "ជជែកផ្ទាល់ជាមួយក្រុមវិស្វករតាំងពីថ្ងៃទី ១ រហូតដល់ដាក់ឱ្យប្រើប្រាស់។",
         },
         {
           title: "ចេញផលិតផលលឿន",
@@ -273,37 +268,33 @@ export const translations: Record<Lang, SiteCopy> = {
       ],
     },
     about: {
-      eyebrow: "អំពីអ្នកនៅពីក្រោយ",
-      title: "មុត វាសនា (Muth Veasna)",
-      role: "Solo Founder · 10+ Years Full-Stack Developer",
-      quote: "«ខ្ញុំមិនបង្កើតកម្មវិធីដែលស្មុគស្មាញទេ — ខ្ញុំបង្កើតកម្មវិធីដែលជួយឱ្យការងារ និងអាជីវកម្មរបស់អ្នកស្រួលជាងមុន។»",
+      eyebrow: "អំពី Pocket Ease",
+      title: "ហោប៉ាវ ធូរ (Pocket Ease)",
+      role: "Product & Engineering Studio · Offline-First Focus",
+      quote: "«យើងមិនបង្កើតកម្មវិធីដែលស្មុគស្មាញទេ — យើងបង្កើតឧបករណ៍ដែលជួយឱ្យការងារ និងអាជីវកម្មរបស់អ្នកស្រួលជាងមុន។»",
       paragraphs: [
-        "Pocket Ease (ហោប៉ាវ ធូរ) គឺជាស្ទូឌីយោឯករាជ្យរបស់ខ្ញុំ។ ក្រោយធ្វើការជា Full-Stack Developer ជាង ១០ ឆ្នាំ ខ្ញុំយកបទពិសោធន៍ទាំងនោះមកកសាងផលិតផល Offline-First ផ្ទាល់ខ្លួន និងជួយស្តាតអាប់ ឬអតិថិជនអន្តរជាតិដោះស្រាយបញ្ហាបច្ចេកវិទ្យាឱ្យបានចំគោលដៅ។",
+        "Pocket Ease គឺជាក្រុមវិស្វកម្ម និងស្ទូឌីយោផលិតផលឯករាជ្យ។ ជាមួយនឹងបទពិសោធន៍អភិវឌ្ឍន៍ប្រព័ន្ធ Full-Stack ជាង ១០ ឆ្នាំ យើងផ្តោតលើការបង្កើតកម្មវិធី Offline-First ដូចជា Pocket POS និងសហការជាមួយស្តាតអាប់ ឬអតិថិជនអន្តរជាតិលើគម្រោងបច្ចេកវិទ្យាដែលរឹងមាំ និងរហ័ស។",
       ],
       stats: [
         { value: "10+", label: "ឆ្នាំបទពិសោធន៍" },
-        { value: "100%", label: "Offline-First Mindset" },
-        { value: "1-on-1", label: "ធ្វើការផ្ទាល់" },
+        { value: "100%", label: "Offline-First" },
+        { value: "Direct", label: "ធ្វើការផ្ទាល់" },
       ],
-      linkedinCta: "មើលបទពិសោធន៍លើ LinkedIn",
-      telegramCta: "ទាក់ទងផ្ទាល់តាម Telegram",
+      telegramCta: "ទាក់ទងក្រុម Pocket Ease",
     },
     contact: {
       eyebrow: "ជំហានបន្ទាប់",
-      title: "ផ្ញើសារមកខ្ញុំ — ទទួលបានចម្លើយត្រង់ៗ និងរហ័ស",
+      title: "ផ្ញើសារមកក្រុមយើង — ទទួលបានចម្លើយត្រង់ៗ និងរហ័ស",
       subtitle:
-        "មិនថាអ្នកចង់សាកល្បង Pocket POS សម្រាប់ហាងរបស់អ្នក ឬមានគំនិតគម្រោងថ្មីដែលត្រូវការ Senior Developer ជួយកសាង — ជជែកផ្ទាល់ជាមួយខ្ញុំតាម Telegram បានភ្លាមៗ។",
+        "មិនថាអ្នកចង់សាកល្បង Pocket POS សម្រាប់ហាងរបស់អ្នក ឬមានគំនិតគម្រោងថ្មីដែលត្រូវការក្រុមវិស្វករជួយកសាង — ជជែកផ្ទាល់ជាមួយ Pocket Ease តាម Telegram បានភ្លាមៗ។",
       telegramTitle: "ជជែកផ្ទាល់តាម Telegram",
-      telegramDesc: "@vmuthdev · ចម្លើយផ្ទាល់ពីខ្ញុំ គ្មាន Bot ឬអន្តរការី",
+      telegramDesc: "Pocket Ease Support · ឆ្លើយតបផ្ទាល់ពីក្រុមការងារ",
       telegramCta: "បើក Telegram ផ្ញើសារ",
       quickTopicsLabel: "ឬចុចផ្ញើសាររហ័ស៖",
       quickTopics: [
         { label: "សាកសួរអំពី Pocket POS", href: "pos" },
         { label: "ពិភាក្សាគម្រោង / MVP", href: "hire" },
       ],
-      linkedinTitle: "ចង់មើលប្រវត្តិការងារមុនទាក់ទង?",
-      linkedinDesc: "ពិនិត្យបទពិសោធន៍ 10+ ឆ្នាំរបស់ខ្ញុំលើ LinkedIn",
-      linkedinCta: "មើល LinkedIn Profile",
       note: "គាំទ្រការទំនាក់ទំនងទាំងភាសាខ្មែរ និងអង់គ្លេស។",
     },
     mobileBar: {
@@ -313,7 +304,6 @@ export const translations: Record<Lang, SiteCopy> = {
     footer: {
       tagline: "ផលិតផល Offline-First និងវិស្វកម្ម Full-Stack ប្រកបដោយទំនុកចិត្ត។",
       rights: "រក្សាសិទ្ធិគ្រប់យ៉ាង។",
-      builtBy: "បង្កើតដោយ",
     },
     a11y: {
       toggleTheme: "ប្តូរពណ៌ផ្ទៃ",
@@ -331,26 +321,26 @@ export const translations: Record<Lang, SiteCopy> = {
       ctaTelegram: "Chat on Telegram",
     },
     hero: {
-      eyebrow: "Pocket Ease (ហោប៉ាវ ធូរ) · Muth Veasna",
+      eyebrow: "Pocket Ease (ហោប៉ាវ ធូរ) · Product & Engineering Team",
       titleLine1: "Software that ",
       titleHighlight: "never quits — even offline",
       subtitle:
-        "Helping Cambodian shops keep selling with zero internet downtime through Pocket POS, and helping startups ship reliable web & mobile products straight with a 10+ year senior full-stack engineer.",
+        "Pocket Ease helps Cambodian shops keep selling with zero internet downtime through Pocket POS, and helps startups ship reliable web & mobile products directly with a 10+ year experienced engineering team.",
       paths: {
         pos: {
           tag: "For Shop Owners · SME & F&B",
-          title: "I need Pocket POS",
+          title: "We need Pocket POS",
           desc: "100% offline selling on Web PWA & Flutter. Zero lost orders when Wi-Fi drops.",
           action: "Try Interactive Demo",
         },
         hire: {
           tag: "For Startups · International",
-          title: "I want to hire you",
-          desc: "MVPs, full-stack apps & architecture — work directly with the builder, no agency layers.",
-          action: "See Services & Hire",
+          title: "Work with our team",
+          desc: "MVPs, full-stack apps & architecture — direct engineering delivery, no middlemen.",
+          action: "See Services & Start",
         },
       },
-      proofLine: ["10+ Years Full-Stack", "100% Offline-First", "Direct Telegram Access"],
+      proofLine: ["10+ Years Full-Stack", "100% Offline-First", "Direct Telegram Support"],
     },
     product: {
       eyebrow: "Flagship Product · Try It Live",
@@ -403,11 +393,11 @@ export const translations: Record<Lang, SiteCopy> = {
       eyebrow: "For Startups & International Clients",
       title: "Senior-level execution — without agency overhead",
       subtitle:
-        "Skip project managers and endless handoffs. You talk directly with the engineer designing, building, and shipping your product.",
+        "Skip bloated processes and endless handoffs. Your team talks directly with the engineers designing, building, and shipping your product.",
       advantages: [
         {
           title: "Zero Middlemen",
-          desc: "Work 1-on-1 with a senior full-stack developer from scoping to launch.",
+          desc: "Work directly with the Pocket Ease engineering team from scoping to launch.",
         },
         {
           title: "Built to Ship Fast",
@@ -461,37 +451,33 @@ export const translations: Record<Lang, SiteCopy> = {
       ],
     },
     about: {
-      eyebrow: "Behind Pocket Ease",
-      title: "Muth Veasna (មុត វាសនា)",
-      role: "Solo Founder · 10+ Years Full-Stack Developer",
-      quote: "“I don’t build complicated software — I build tools that make work feel effortless.”",
+      eyebrow: "About Pocket Ease",
+      title: "Pocket Ease (ហោប៉ាវ ធូរ)",
+      role: "Product & Engineering Studio · Offline-First Focus",
+      quote: "“We don’t build complicated software — we build tools that make work feel effortless.”",
       paragraphs: [
-        "Pocket Ease (ហោប៉ាវ ធូរ) is my independent product and engineering studio. After 10+ years building full-stack systems, I’m channeling that craft into offline-first products like Pocket POS and partnering directly with startups and international clients who value reliability and speed.",
+        "Pocket Ease is an independent product and engineering studio. Backed by 10+ years of full-stack development experience, our team channels that craft into offline-first products like Pocket POS and partners directly with startups and international clients who value reliability and speed.",
       ],
       stats: [
-        { value: "10+", label: "Years Shipping" },
-        { value: "100%", label: "Offline-First Mindset" },
-        { value: "1-on-1", label: "Direct Builder" },
+        { value: "10+", label: "Years Experience" },
+        { value: "100%", label: "Offline-First" },
+        { value: "Direct", label: "Team Access" },
       ],
-      linkedinCta: "Review LinkedIn Profile",
-      telegramCta: "Message on Telegram",
+      telegramCta: "Contact Pocket Ease Team",
     },
     contact: {
       eyebrow: "Next Step",
       title: "Send your idea — get a straight, honest answer",
       subtitle:
-        "Whether you want early access to Pocket POS for your shop or need a senior engineer to build your next product, Telegram is the fastest way to reach me directly.",
-      telegramTitle: "Message me on Telegram",
-      telegramDesc: "@vmuthdev · Direct reply from me, no bots or account managers",
+        "Whether you want early access to Pocket POS for your shop or need our engineering team to build your next product, Telegram is the fastest way to reach Pocket Ease directly.",
+      telegramTitle: "Message Pocket Ease on Telegram",
+      telegramDesc: "Pocket Ease Support · Direct reply from our team",
       telegramCta: "Open Telegram",
       quickTopicsLabel: "Or jump straight in with:",
       quickTopics: [
         { label: "Ask about Pocket POS", href: "pos" },
         { label: "Discuss a project / MVP", href: "hire" },
       ],
-      linkedinTitle: "Want to verify my track record first?",
-      linkedinDesc: "Review 10+ years of full-stack experience on LinkedIn",
-      linkedinCta: "View LinkedIn",
       note: "Available in both Khmer and English.",
     },
     mobileBar: {
@@ -499,9 +485,8 @@ export const translations: Record<Lang, SiteCopy> = {
       telegram: "Telegram",
     },
     footer: {
-      tagline: "Offline-first software & senior full-stack engineering.",
+      tagline: "Offline-first software & full-stack engineering.",
       rights: "All rights reserved.",
-      builtBy: "Built by",
     },
     a11y: {
       toggleTheme: "Toggle color theme",

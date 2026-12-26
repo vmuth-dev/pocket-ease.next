@@ -10,7 +10,6 @@ import {
   CheckCircleIcon,
   CloseIcon,
   LayersIcon,
-  LinkedInIcon,
   MenuIcon,
   MoonIcon,
   RocketIcon,
@@ -518,20 +517,10 @@ export function LandingPage() {
 
                 <div className="mt-7 flex flex-wrap items-center gap-3">
                   <a
-                    href={siteConfig.links.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-emerald-400 hover:text-emerald-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-emerald-600 dark:hover:text-emerald-400"
-                  >
-                    <LinkedInIcon className="h-4 w-4 text-[#0A66C2] dark:text-sky-400" />
-                    {t.about.linkedinCta}
-                    <ArrowUpRightIcon className="h-4 w-4" />
-                  </a>
-                  <a
                     href={siteConfig.links.telegram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-[#059669] transition-colors hover:bg-emerald-50 dark:text-emerald-400 dark:hover:bg-emerald-950/50"
+                    className="inline-flex items-center gap-2 rounded-xl bg-[#059669] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#047857]"
                   >
                     <TelegramIcon className="h-4 w-4" />
                     {t.about.telegramCta}
@@ -563,7 +552,7 @@ export function LandingPage() {
                       {siteConfig.brandEn}
                     </div>
                     <div className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                      {siteConfig.brandKm} · {siteConfig.telegramHandle}
+                      {siteConfig.brandKm} · {siteConfig.telegramLabel}
                     </div>
                   </div>
                 </div>
@@ -588,9 +577,8 @@ export function LandingPage() {
                 </p>
               </div>
 
-              <div className="mt-9 grid grid-cols-1 gap-4 lg:grid-cols-12">
-                {/* Primary Telegram Block */}
-                <div className="flex flex-col justify-between rounded-2xl bg-[#059669] p-6 lg:col-span-7">
+              <div className="mt-9">
+                <div className="flex flex-col justify-between gap-6 rounded-2xl bg-[#059669] p-6 sm:flex-row sm:items-end sm:p-8">
                   <div>
                     <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/15 text-white">
                       <TelegramIcon className="h-5 w-5" />
@@ -625,7 +613,7 @@ export function LandingPage() {
                     </div>
                   </div>
 
-                  <div className="mt-6">
+                  <div className="shrink-0">
                     <a
                       href={siteConfig.links.telegram}
                       target="_blank"
@@ -637,28 +625,6 @@ export function LandingPage() {
                     </a>
                   </div>
                 </div>
-
-                {/* Secondary LinkedIn Track Record Block */}
-                <a
-                  href={siteConfig.links.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex flex-col justify-between rounded-2xl border border-slate-700 bg-slate-800/70 p-6 transition-colors hover:border-slate-500 hover:bg-slate-800 lg:col-span-5"
-                >
-                  <div>
-                    <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-sky-400">
-                      <LinkedInIcon className="h-5 w-5" />
-                    </div>
-                    <h3 className="mt-4 text-lg font-bold text-white">
-                      {t.contact.linkedinTitle}
-                    </h3>
-                    <p className="mt-1.5 text-sm text-slate-300">{t.contact.linkedinDesc}</p>
-                  </div>
-                  <div className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-slate-100">
-                    {t.contact.linkedinCta}
-                    <ArrowUpRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </div>
-                </a>
               </div>
 
               <p className="mt-6 text-xs text-slate-400">{t.contact.note}</p>
@@ -684,29 +650,17 @@ export function LandingPage() {
 
           <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400">
             <span>
-              © {siteConfig.year} {siteConfig.brandEn}. {t.footer.rights} {t.footer.builtBy}{" "}
-              {lang === "km" ? siteConfig.founderKm : siteConfig.founderEn}.
+              © {siteConfig.year} {siteConfig.brandEn}. {t.footer.rights}
             </span>
-            <div className="flex items-center gap-2">
-              <a
-                href={siteConfig.links.telegram}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Telegram"
-                className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 transition-colors hover:border-emerald-400 hover:text-emerald-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-emerald-700 dark:hover:text-emerald-400"
-              >
-                <TelegramIcon className="h-3.5 w-3.5" />
-              </a>
-              <a
-                href={siteConfig.links.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 transition-colors hover:border-emerald-400 hover:text-emerald-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-emerald-700 dark:hover:text-emerald-400"
-              >
-                <LinkedInIcon className="h-3.5 w-3.5" />
-              </a>
-            </div>
+            <a
+              href={siteConfig.links.telegram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Telegram"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 transition-colors hover:border-emerald-400 hover:text-emerald-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-emerald-700 dark:hover:text-emerald-400"
+            >
+              <TelegramIcon className="h-3.5 w-3.5" />
+            </a>
           </div>
         </div>
       </footer>

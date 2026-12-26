@@ -8,14 +8,6 @@ export function TelegramIcon({ className = "h-4 w-4" }: IconProps) {
   );
 }
 
-export function LinkedInIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
-      <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.05 8.22C14.37 8.22 13.43 9.14 12.96 9.86V8.5H9.59C9.63 9.4 9.59 19.5 9.59 19.5H12.96V13.36C12.96 13.02 12.99 12.69 13.09 12.45C13.36 11.78 13.98 11.09 15.02 11.09C16.38 11.09 17.06 12.13 17.06 13.65V19.5H20.44V13.02Z" />
-    </svg>
-  );
-}
-
 export function SunIcon({ className = "h-4 w-4" }: IconProps) {
   return (
     <svg

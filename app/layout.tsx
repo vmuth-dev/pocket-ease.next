@@ -20,11 +20,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://pocket-ease.com"),
   title: "Pocket Ease (ហោប៉ាវ ធូរ) — Offline-First Software & Full-Stack Engineering",
   description:
-    "Pocket Ease (ហោប៉ាវ ធូរ) by Muth Veasna (មុត វាសនា). Makers of Pocket POS — 100% offline Web PWA & Flutter POS for Cambodian SMEs — and senior full-stack engineering services for startups & international clients.",
+    "Pocket Ease (ហោប៉ាវ ធូរ) builds 100% offline-first software like Pocket POS for Cambodian SMEs and delivers full-stack engineering services for startups & international teams.",
   openGraph: {
     title: "Pocket Ease (ហោប៉ាវ ធូរ)",
     description:
-      "100% offline-first Pocket POS and senior full-stack web & mobile engineering by Muth Veasna.",
+      "100% offline-first Pocket POS and full-stack web & mobile engineering by the Pocket Ease team.",
     type: "website",
     locale: "en_US",
     alternateLocale: ["km_KH"],
