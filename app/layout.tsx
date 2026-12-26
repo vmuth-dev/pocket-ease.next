@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Kantumruy_Pro } from "next/font/google";
 import "./globals.css";
 
@@ -9,7 +9,15 @@ const kantumruyPro = Kantumruy_Pro({
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#F8FAFC" },
+    { media: "(prefers-color-scheme: dark)", color: "#0B1120" },
+  ],
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://pocket-ease.com"),
   title: "Pocket Ease (ហោប៉ាវ ធូរ) — Offline-First Software & Full-Stack Engineering",
   description:
     "Pocket Ease (ហោប៉ាវ ធូរ) by Muth Veasna (មុត វាសនា). Makers of Pocket POS — 100% offline Web PWA & Flutter POS for Cambodian SMEs — and senior full-stack engineering services for startups & international clients.",
