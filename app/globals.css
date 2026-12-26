@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-kantumruy-pro), "Kantumruy Pro", ui-sans-serif, system-ui, sans-serif;
+  --color-emerald-brand: #059669;
+  --color-emerald-brand-hover: #047857;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-kantumruy-pro), "Kantumruy Pro", ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background-color: #a7f3d0;
+  color: #064e3b;
+}
+
+.dark ::selection {
+  background-color: #065f46;
+  color: #ecfdf5;
+}
