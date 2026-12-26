@@ -50,9 +50,9 @@ function subscribePreference(callback: () => void) {
 function getLangSnapshot(): Lang {
   try {
     const saved = localStorage.getItem("pe-lang");
-    return saved === "en" ? "en" : "km";
+    return saved === "km" ? "km" : "en";
   } catch {
-    return "km";
+    return "en";
   }
 }
 
@@ -65,7 +65,7 @@ function getThemeSnapshot(): boolean {
 }
 
 export function LandingPage() {
-  const lang = useSyncExternalStore<Lang>(subscribePreference, getLangSnapshot, () => "km");
+  const lang = useSyncExternalStore<Lang>(subscribePreference, getLangSnapshot, () => "en");
   const isDark = useSyncExternalStore(subscribePreference, getThemeSnapshot, () => false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 

@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     description:
       "100% offline-first Pocket POS and senior full-stack web & mobile engineering by Muth Veasna.",
     type: "website",
-    locale: "km_KH",
-    alternateLocale: ["en_US"],
+    locale: "en_US",
+    alternateLocale: ["km_KH"],
   },
 };
 
@@ -51,7 +51,7 @@ const themeInitScript = `
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="km"
+      lang="en"
       className={`${kantumruyPro.variable} scroll-smooth antialiased`}
       suppressHydrationWarning
     >
